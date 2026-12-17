@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Business growth & technology, built around how you already work",
+    "description": "AskShree Solutions works the levers that move revenue: lead generation, sales development, digital marketing, client management. And builds the CRM, ERP and automation underneath them."
+  },
+
+  "hero": {
+    "eyebrow": "Business growth × technology · Pan-India",
+    "title": "Solutions built around your business.",
+    "titleAccent": "Not the other way around.",
+    "body": "We work the levers that actually move revenue: lead generation, sales development, digital marketing, client management. And we build the CRM, ERP and automation underneath them. One ecosystem, shaped to how your business already runs.",
+    "primaryCta": { "label": "Start a conversation", "href": "/contact" },
+    "secondaryCta": { "label": "See our solutions", "href": "/solutions" },
+    "proofPoints": [
+      "Made in India",
+      "Your data, your control",
+      "Built to your workflow"
+    ]
+  },
+
+  "ticker": {
+    "label": "Industries we serve"
+  },
+
+  "why": {
+    "kicker": "Why ASKSHREE",
+    "title": "Every business is different.\nIts solutions should be too.",
+    "intro": "You shouldn't have to reshape your company around rigid software. We build the other way round.",
+    "items": [
+      {
+        "icon": "crosshair",
+        "title": "Built around your business",
+        "body": "Not generic software. Every solution is shaped to your workflows, processes and goals."
+      },
+      {
+        "icon": "flag",
+        "title": "Made in India",
+        "body": "Designed for Indian businesses, with a working understanding of local operational reality."
+      },
+      {
+        "icon": "shield",
+        "title": "Your data, your control",
+        "body": "Complete ownership of your business data. Never shared, sold or used without authorisation."
+      },
+      {
+        "icon": "sliders",
+        "title": "Extreme customization",
+        "body": "ERP, CRM and automation built to match how your business actually operates today."
+      },
+      {
+        "icon": "activity",
+        "title": "Real-time visibility",
+        "body": "Centralised dashboards, live reporting and business intelligence you can act on."
+      }
+    ]
+  },
+
+  "quote": {
+    "text": "Build the solution around the business, not the business around the solution.",
+    "attribution": "Prince Pasi · Founder & CEO"
+  },
+
+  "founders": {
+    "kicker": "Founders' desk",
+    "title": "Different strengths. One vision.",
+    "linkLabel": "Read the full story",
+    "linkHref": "/about"
+  },
+
+  "contact": {
+    "kicker": "Start here",
+    "title": "Tell us what's slowing the business down.",
+    "body": "We'll come back with a straight read on what we'd build, what it would take, and whether we're the right people for it."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "title": "CRM Solutions",
+    "description": "Capture every lead, track every conversation, automate the follow-ups and close more deals, from one CRM built around your sales process, not someone else's."
+  },
+
+  "hero": {
+    "eyebrow": "CRM Solutions",
+    "title": "Turn more leads into customers",
+    "titleAccent": "with AskShree CRM.",
+    "body": "Capture every lead, track every conversation, automate the follow-ups, and close more deals, from one system built around your sales process, not someone else's.",
+    "primaryCta": { "label": "Request CRM demo", "href": "/contact?interest=crm" },
+    "secondaryCta": { "label": "Book a consultation", "href": "/contact" },
+    "proofPoints": [
+      "Lead management",
+      "Sales automation",
+      "Real-time insights",
+      "100% data ownership"
+    ]
+  },
+
+  "dashboard": {
+    "title": "AskShree CRM · pipeline",
+    "badge": "Live",
+    "footnote": "Follow-ups today · 6 scheduled · 0 missed",
+    "disclaimer": "Illustrative data",
+    "stats": [
+      { "label": "Total leads", "value": 1248, "format": "number" },
+      { "label": "Open deals", "value": 312, "format": "number" },
+      { "label": "Won / month", "value": 84, "format": "number" },
+      { "label": "Conversion", "value": 24.8, "format": "percent" }
+    ],
+    "trend": {
+      "label": "Leads this quarter",
+      "series": [38, 46, 41, 58, 63, 57, 72, 81, 76, 94]
+    },
+    "funnel": {
+      "label": "Deals by stage",
+      "stages": [
+        { "name": "Qualified", "value": 100 },
+        { "name": "Proposal", "value": 72 },
+        { "name": "Negotiation", "value": 45 },
+        { "name": "Closed won", "value": 27 }
+      ]
+    }
+  },
+
+  "problems": {
+    "kicker": "Common sales challenges",
+    "title": "If any of this sounds familiar, the system is the problem",
+    "items": [
+      {
+        "icon": "user-x",
+        "title": "Leads slip away",
+        "body": "No consistent follow-up process, so interest goes cold before anyone calls back."
+      },
+      {
+        "icon": "eye-off",
+        "title": "No pipeline visibility",
+        "body": "You can't see where deals stand without asking three people for an update."
+      },
+      {
+        "icon": "table",
+        "title": "Excel-based tracking",
+        "body": "Manual updates, version confusion, and numbers nobody fully trusts."
+      },
+      {
+        "icon": "users",
+        "title": "No team accountability",
+        "body": "Activity is invisible, so coaching turns into guesswork and blame."
+      },
+      {
+        "icon": "trending-down",
+        "title": "Missed opportunities",
+        "body": "Customers who were ready to buy fall through the cracks in the handover."
+      }
+    ]
+  },
+
+  "features": {
+    "kicker": "What's inside",
+    "title": "Everything your sales team\nneeds to close more deals",
+    "intro": "Configured to your stages, your fields, your rules. Not a template you have to work around.",
+    "items": [
+      {
+        "icon": "user-plus",
+        "title": "Lead management",
+        "body": "Capture from every source, score, assign and organise, with no duplicate records."
+      },
+      {
+        "icon": "git-branch",
+        "title": "Pipeline tracking",
+        "body": "Every opportunity visible at every stage, with value, age and next action."
+      },
+      {
+        "icon": "bell-ring",
+        "title": "Follow-up automation",
+        "body": "Reminders, sequences and escalations that fire on their own, on your cadence."
+      },
+      {
+        "icon": "contact",
+        "title": "Customer management",
+        "body": "Full interaction history in one place, so any team member can pick up the thread."
+      },
+      {
+        "icon": "bar-chart",
+        "title": "Reports & dashboards",
+        "body": "Live numbers on pipeline, conversion and activity. The ones you actually review."
+      },
+      {
+        "icon": "lock",
+        "title": "Your data, your rules",
+        "body": "Role-based access, audit trails and complete ownership of the data inside."
+      }
+    ]
+  },
+
+  "workflow": {
+    "kicker": "CRM workflow",
+    "title": "Lead in. Customer out.",
+    "steps": [
+      {
+        "n": "01",
+        "name": "Lead capture",
+        "note": "From forms, calls, ads and referrals"
+      },
+      {
+        "n": "02",
+        "name": "Qualification",
+        "note": "Score and route to the right owner"
+      },
+      {
+        "n": "03",
+        "name": "Follow-up",
+        "note": "Automated reminders and sequences"
+      },
+      {
+        "n": "04",
+        "name": "Meeting",
+        "note": "Scheduled, logged, prepared for"
+      },
+      {
+        "n": "05",
+        "name": "Proposal",
+        "note": "Sent and tracked from the record"
+      },
+      {
+        "n": "06",
+        "name": "Negotiation",
+        "note": "Stage, value and risk always visible"
+      },
+      {
+        "n": "07",
+        "name": "Customer",
+        "note": "Handover with the full history intact"
+      }
+    ]
+  },
+
+  "industries": {
+    "title": "Built for sales teams in",
+    "linkLabel": "All industries",
+    "linkHref": "/industries",
+    "tags": [
+      "Construction & Real Estate",
+      "Education & Academia",
+      "Manufacturing & Supply Chain",
+      "IT & SaaS",
+      "Finance & Financial Services",
+      "Medical & Pharma",
+      "Hotels & Restaurants"
+    ],
+    "outlineTag": "SMEs across sectors"
+  },
+
+  "cta": {
+    "kicker": "Next step",
+    "title": "Stop managing leads in Excel.",
+    "body": "Show us how your sales process runs today. We'll show you the CRM we'd build around it, and what changes in week one.",
+    "primaryCta": { "label": "Request CRM demo", "href": "/contact?interest=crm" },
+    "secondaryCta": { "label": "Book a consultation", "href": "/contact" }
+  },
+
+  "testimonialId": "mes-wadia"
+}

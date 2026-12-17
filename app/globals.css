@@ -1,0 +1,411 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* ══════════════════════════════════════════════════════════════════════════
+   AskShree Solutions, design tokens.
+
+   Derived from the "Industry" design system: a steel-blue accent on a light
+   technical ground, Barlow Condensed over Barlow, and components drawn as
+   blueprint objects, square corners, hairline borders, registration marks.
+
+   Two deliberate departures from the source system:
+     1. The ground is warmed from a cool grey (#f2f2f3) to a paper white
+        (#fbfaf8), and every "surface" grey is lifted to white or near-white.
+        A drafting sheet, not a UI panel.
+     2. A fractal-noise grain sits over the whole page at ~3% so those whites
+        read as stock rather than as #fff.
+   ══════════════════════════════════════════════════════════════════════ */
+
+@theme {
+  /*, type, */
+  --font-heading: var(--font-barlow-condensed), "Barlow Condensed", system-ui,
+    sans-serif;
+  --font-body: var(--font-barlow), "Barlow", system-ui, sans-serif;
+  --font-sans: var(--font-barlow), "Barlow", system-ui, sans-serif;
+
+  /*, paper grounds: the sheet, a tinted band, and raised stock, */
+  --color-paper: #fbfaf8;
+  --color-paper-2: #f6f4f0;
+  --color-paper-3: #f1eee8;
+  --color-raised: #ffffff;
+
+  /*, ink: body text and a warmed neutral ramp (the source ramp was cool), */
+  --color-ink: #1c1e20;
+  --color-ink-100: #faf9f6;
+  --color-ink-200: #f0eee9;
+  --color-ink-300: #ddd9d2;
+  --color-ink-400: #bfbab1;
+  --color-ink-500: #9e9990;
+  --color-ink-600: #7e7a72;
+  --color-ink-700: #605d57;
+  --color-ink-800: #45433f;
+  --color-ink-900: #2c2b28;
+
+  /*, steel: the single accent voice, carried straight from the design, */
+  --color-steel: #5980a6;
+  --color-steel-100: #eef6ff;
+  --color-steel-200: #d6ebff;
+  --color-steel-300: #b5d9fd;
+  --color-steel-400: #94bce3;
+  --color-steel-500: #749dc4;
+  --color-steel-600: #597ea3;
+  --color-steel-700: #416180;
+  --color-steel-800: #2c455d;
+  --color-steel-900: #1d2d3d;
+
+  --color-line: color-mix(in srgb, #1c1e20 15%, transparent);
+  --color-line-strong: color-mix(in srgb, #1c1e20 28%, transparent);
+
+  /*, elevation, tuned to the paper ground, */
+  --shadow-sheet-sm: 0 1px 2px color-mix(in srgb, #2c2b28 10%, transparent);
+  --shadow-sheet: 0 3px 12px color-mix(in srgb, #2c2b28 10%, transparent);
+  --shadow-sheet-lg: 0 16px 40px color-mix(in srgb, #2c2b28 14%, transparent);
+
+  /*, the system is square; radius is the exception, not the rule, */
+  --radius-sheet: 0px;
+
+  --ease-sheet: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Route entrance, driven by app/template.tsx. */
+  --animate-page-in: page-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-ticker: ticker 52s linear infinite;
+  --animate-pulse-dot: pulse-dot 2.4s ease-in-out infinite;
+  --animate-draw: draw 1.6s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+
+  @keyframes page-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ticker {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes pulse-dot {
+    0%,
+    100% {
+      opacity: 0.3;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.4);
+    }
+  }
+
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+
+/* shadcn semantic tokens, remapped onto the palette above so that anything
+   pulled in later with `npx shadcn add` lands on-brand instead of neutral. */
+@theme inline {
+  --color-background: var(--color-paper);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-raised);
+  --color-card-foreground: var(--color-ink);
+  --color-popover: var(--color-raised);
+  --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-steel-700);
+  --color-primary-foreground: var(--color-paper);
+  --color-secondary: var(--color-paper-2);
+  --color-secondary-foreground: var(--color-steel-900);
+  --color-muted: var(--color-paper-2);
+  --color-muted-foreground: var(--color-ink-700);
+  --color-accent: var(--color-steel-100);
+  --color-accent-foreground: var(--color-steel-800);
+  --color-destructive: #a4443a;
+  --color-border: var(--color-line);
+  --color-input: var(--color-line);
+  --color-ring: var(--color-steel);
+  --color-chart-1: var(--color-steel-400);
+  --color-chart-2: var(--color-steel-500);
+  --color-chart-3: var(--color-steel-600);
+  --color-chart-4: var(--color-steel-700);
+  --color-chart-5: var(--color-steel-900);
+}
+
+:root {
+  --radius: 0px;
+  /* Header height, sections use it for scroll-margin so anchor links land
+     below the sticky bar rather than under it. */
+  --header-h: 72px;
+}
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+
+  html {
+    @apply font-body;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper text-ink;
+    font-size: 15px;
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* The system's focus ring, never the browser default. */
+  :focus-visible {
+    outline: 2px solid var(--color-steel);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-steel) 28%, transparent);
+  }
+
+  [id] {
+    scroll-margin-top: calc(var(--header-h) + 24px);
+  }
+}
+
+@layer components {
+  /* ── Blueprint frame ───────────────────────────────────────────────────
+     The wireframe object every card, figure and framed button wears: square,
+     hairline-bordered, with "+" registration marks pushed outside the box.
+     Rendered by <Frame>; the marks are the four `.bp-corner` children.        */
+  .bp {
+    position: relative;
+    border: 1px solid var(--color-line);
+    border-radius: 0;
+  }
+
+  .bp-corner {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    color: color-mix(in srgb, var(--color-ink) 45%, transparent);
+    transition: color 0.3s var(--ease-sheet);
+  }
+
+  .bp-corner::before,
+  .bp-corner::after {
+    content: "";
+    position: absolute;
+    background: currentColor;
+  }
+
+  .bp-corner::before {
+    left: 5px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+  }
+
+  .bp-corner::after {
+    top: 5px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+  }
+
+  .bp-corner-tl {
+    top: -6px;
+    left: -6px;
+  }
+  .bp-corner-tr {
+    top: -6px;
+    right: -6px;
+  }
+  .bp-corner-bl {
+    bottom: -6px;
+    left: -6px;
+  }
+  .bp-corner-br {
+    bottom: -6px;
+    right: -6px;
+  }
+
+  /* On hover the frame and its marks pick up the accent together. */
+  .bp-hover:hover {
+    border-color: var(--color-steel-400);
+  }
+  .bp-hover:hover .bp-corner {
+    color: var(--color-steel);
+  }
+
+  /* Registration marks are drawn in ink, which disappears on the reversed
+     steel fields. Anything framed on a dark ground gets this instead. */
+  .bp-marks-light .bp-corner {
+    color: color-mix(in srgb, var(--color-paper) 60%, transparent);
+  }
+
+  /* ── Drafting grid ─────────────────────────────────────────────────────
+     The faint squared paper behind heroes and feature bands.                */
+  .bp-grid {
+    background-image:
+      linear-gradient(var(--color-steel-200) 1px, transparent 1px),
+      linear-gradient(90deg, var(--color-steel-200) 1px, transparent 1px);
+    background-size: 84px 84px;
+  }
+
+  .bp-grid-dark {
+    background-image:
+      linear-gradient(rgba(148, 188, 227, 0.13) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 188, 227, 0.13) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  /* ── Section label ─────────────────────────────────────────────────────
+     The condensed, letterspaced kicker that opens most sections.            */
+  .kicker {
+    @apply font-heading text-steel-700;
+    font-size: 12px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  /* ── Paper grain ───────────────────────────────────────────────────────
+     A fixed fractal-noise wash over the whole page. Multiply keeps it out of
+     the way on the dark navy bands and lets it bite on the whites. Fixed
+     rather than per-section so it costs one composited layer, not thirty.   */
+  .paper-grain::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    pointer-events: none;
+    opacity: 0.05;
+    /* Deliberately NOT mix-blend-mode. Blending a viewport-sized fixed layer
+       forces the compositor to re-blend the whole screen on every scrolled
+       frame, which is enough on its own to make the page feel like it is
+       dragging. Promoted to its own layer and composited straight. */
+    transform: translateZ(0);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@layer utilities {
+  /* Page gutter, one definition so every section lines up on the same rails. */
+  .shell {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+
+  @media (min-width: 768px) {
+    .shell {
+      padding-inline: 32px;
+    }
+  }
+
+  .shell-narrow {
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+
+  /* Anything that must sit above the grain overlay (header, dialogs). */
+  .above-grain {
+    z-index: 100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   Dark Theme (Midnight Executive) Overrides
+   Activated via data-theme="dark" or class "dark" on <html>
+   ══════════════════════════════════════════════════════════════════════════ */
+
+html[data-theme="dark"],
+html.dark {
+  --color-paper: #0b1120;
+  --color-paper-2: #111827;
+  --color-paper-3: #1f2937;
+  --color-raised: #131c2e;
+
+  --color-ink: #f1f5f9;
+  --color-ink-100: #0f172a;
+  --color-ink-200: #1e293b;
+  --color-ink-300: #334155;
+  --color-ink-400: #475569;
+  --color-ink-500: #64748b;
+  --color-ink-600: #94a3b8;
+  --color-ink-700: #cbd5e1;
+  --color-ink-800: #e2e8f0;
+  --color-ink-900: #f8fafc;
+
+  --color-steel: #38bdf8;
+  --color-steel-100: #162032;
+  --color-steel-200: #2a3a52;
+  --color-steel-300: #7dd3fc;
+  --color-steel-400: #38bdf8;
+  --color-steel-500: #0ea5e9;
+  --color-steel-600: #38bdf8;
+  --color-steel-700: #7dd3fc;
+  --color-steel-800: #e2e8f0;
+  --color-steel-900: #f8fafc;
+}
+
+/* Ensure reversed dark background fields (bg-steel-900) remain deep navy in dark mode */
+html[data-theme="dark"] .bg-steel-900,
+html.dark .bg-steel-900 {
+  background-color: #050a14 !important;
+  color: #f1f5f9 !important;
+}
+
+/* Ensure text-paper inside dark background fields stays crisp white in dark mode */
+html[data-theme="dark"] .bg-steel-900 .text-paper,
+html.dark .bg-steel-900 .text-paper {
+  color: #f8fafc !important;
+}
+
+/* Ensure drafting grid lines adapt nicely on dark grounds */
+html[data-theme="dark"] .bp-grid,
+html.dark .bp-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+}
+
+
+

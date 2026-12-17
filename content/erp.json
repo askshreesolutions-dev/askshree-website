@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "ERP Solutions",
+    "description": "Streamline operations, automate processes and get real-time visibility across your entire business, from a custom ERP built around how your company already runs."
+  },
+
+  "hero": {
+    "eyebrow": "ERP Solutions",
+    "title": "Custom ERP solutions",
+    "titleAccent": "built around your business.",
+    "body": "Streamline operations, automate processes and get real-time visibility across your entire business, from a single platform shaped to your departments, your approvals and your reporting.",
+    "primaryCta": { "label": "Request ERP demo", "href": "/contact?interest=erp" },
+    "secondaryCta": { "label": "Schedule consultation", "href": "/contact" },
+    "proofPoints": [
+      "Real-time visibility",
+      "Process automation",
+      "100% data ownership",
+      "Scalable & secure"
+    ]
+  },
+
+  "dashboard": {
+    "title": "AskShree ERP · operations",
+    "badge": "Live",
+    "footnote": "Approvals pending · 4 · Average clearance 6h",
+    "disclaimer": "Illustrative data",
+    "stats": [
+      { "label": "Total projects", "value": 28, "format": "number" },
+      { "label": "Total employees", "value": 156, "format": "number" },
+      { "label": "Total vendors", "value": 42, "format": "number" },
+      { "label": "Total invoices", "value": 320, "format": "number" }
+    ],
+    "trend": {
+      "label": "Recent activity",
+      "series": [42, 55, 48, 61, 70, 66, 78, 74, 88, 92]
+    },
+    "breakdown": {
+      "label": "Project status",
+      "segments": [
+        { "name": "On track", "value": 53 },
+        { "name": "At risk", "value": 22 },
+        { "name": "Delayed", "value": 15 },
+        { "name": "Complete", "value": 10 }
+      ]
+    }
+  },
+
+  "problems": {
+    "kicker": "Common operational challenges",
+    "title": "Are you facing any of these?",
+    "items": [
+      {
+        "icon": "table",
+        "title": "Multiple Excel sheets",
+        "body": "Data scattered across departments, with no single version anyone agrees on."
+      },
+      {
+        "icon": "eye-off",
+        "title": "Lack of visibility",
+        "body": "No real-time view of operations, so decisions wait on someone compiling a file."
+      },
+      {
+        "icon": "file-text",
+        "title": "Manual reporting",
+        "body": "Hours spent building reports that are already stale by the time they're read."
+      },
+      {
+        "icon": "clock",
+        "title": "Process delays",
+        "body": "Approvals and updates take too long because nothing routes itself."
+      },
+      {
+        "icon": "copy",
+        "title": "Data duplication",
+        "body": "The same information entered repeatedly, drifting apart with every copy."
+      }
+    ]
+  },
+
+  "modules": {
+    "kicker": "ERP modules",
+    "title": "Everything you need to run\nyour business seamlessly",
+    "intro": "Take the modules you need now and add the rest when the business is ready. The platform is the same either way.",
+    "items": [
+      {
+        "icon": "package",
+        "title": "Inventory Management",
+        "body": "Stock levels, movement and valuation accurate across every location."
+      },
+      {
+        "icon": "clipboard-list",
+        "title": "Project Management",
+        "body": "Scope, timeline, cost and status visible from site to office."
+      },
+      {
+        "icon": "users",
+        "title": "Workforce Management",
+        "body": "Attendance, deployment and productivity in one record per person."
+      },
+      {
+        "icon": "landmark",
+        "title": "Finance & Accounting",
+        "body": "Ledgers, invoicing and reconciliation tied to the operations that caused them."
+      },
+      {
+        "icon": "file-text",
+        "title": "Document Management",
+        "body": "Versioned documents with access control and a retrievable history."
+      },
+      {
+        "icon": "check-square",
+        "title": "Workflow Approvals",
+        "body": "Approval chains that route, escalate and record themselves."
+      },
+      {
+        "icon": "bar-chart",
+        "title": "Reporting & Analytics",
+        "body": "Operational and financial reporting on live data, not a monthly export."
+      },
+      {
+        "icon": "layout-dashboard",
+        "title": "Custom Dashboards",
+        "body": "A different view for the site engineer, the accountant and the director."
+      }
+    ]
+  },
+
+  "verticals": {
+    "kicker": "Built for",
+    "title": "One platform, shaped per sector",
+    "items": [
+      {
+        "icon": "hard-hat",
+        "name": "Construction ERP",
+        "body": "Project costing, site-to-office reporting, vendor and material tracking."
+      },
+      {
+        "icon": "graduation-cap",
+        "name": "Education ERP",
+        "body": "Admissions, administration, records and stakeholder communication."
+      },
+      {
+        "icon": "factory",
+        "name": "Manufacturing ERP",
+        "body": "Production planning, inventory accuracy and quality records."
+      },
+      {
+        "icon": "briefcase",
+        "name": "Business Operations ERP",
+        "body": "Finance, workforce and document workflows for service businesses."
+      }
+    ]
+  },
+
+  "caseStudy": {
+    "kicker": "Featured case study",
+    "client": "Suraksha City",
+    "title": "Suraksha City ERP",
+    "subtitle": "Real results. Real impact.",
+    "industry": "Construction & Infrastructure",
+    "columns": [
+      {
+        "heading": "Challenge",
+        "body": "Operational processes were managed through Excel sheets and manual tracking, spread across teams with no single source of truth."
+      },
+      {
+        "heading": "Solution",
+        "body": "A custom ERP with centralised modules and real-time dashboards, built around the way the business already ran."
+      },
+      {
+        "heading": "Result",
+        "items": [
+          "Improved business visibility",
+          "Faster, self-serve reporting",
+          "Better operational control",
+          "Centralised data management"
+        ]
+      }
+    ],
+    "testimonialId": "suraksha-city"
+  },
+
+  "trustBar": [
+    { "icon": "flag", "label": "Made in India" },
+    { "icon": "lock", "label": "100% data ownership" },
+    { "icon": "sliders", "label": "Customizable solutions" },
+    { "icon": "life-buoy", "label": "Dedicated support" },
+    { "icon": "trending-up", "label": "Scalable for growth" }
+  ],
+
+  "cta": {
+    "kicker": "Next step",
+    "title": "Ready to digitize your operations?",
+    "body": "Let's build an ERP that works the way your business works. Show us the processes that hurt today and we'll show you what we'd change first.",
+    "primaryCta": { "label": "Request ERP demo", "href": "/contact?interest=erp" },
+    "secondaryCta": { "label": "Schedule consultation", "href": "/contact" }
+  }
+}

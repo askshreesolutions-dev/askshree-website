@@ -1,0 +1,95 @@
+{
+  "name": "ASKSHREE SOLUTIONS",
+  "shortName": "AskShree",
+  "tagline": "Growing businesses. Delivering solutions.",
+  "description": "A business growth and technology company. We work the levers that move revenue: lead generation, sales development, digital marketing, client management. And we build the CRM, ERP and automation underneath them.",
+  "url": "https://askshreesolutions.com",
+  "locale": "en_IN",
+
+  "nav": [
+    {
+      "label": "Solutions",
+      "href": "/solutions",
+      "children": [
+        {
+          "label": "CRM Solutions",
+          "href": "/solutions/crm",
+          "note": "Turn more leads into customers"
+        },
+        {
+          "label": "ERP Solutions",
+          "href": "/solutions/erp",
+          "note": "Run operations from one platform"
+        },
+        {
+          "label": "All seven solutions",
+          "href": "/solutions",
+          "note": "Growth work and the systems under it"
+        }
+      ]
+    },
+    { "label": "Industries", "href": "/industries" },
+    { "label": "About", "href": "/about" },
+    { "label": "Careers", "href": "/careers" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+
+  "contact": {
+    "generalEmail": "princepasi060@gmail.com",
+    "location": "Pan-India",
+    "responseTime": "Usually within one working day"
+  },
+
+  "founders": [
+    {
+      "id": "prince-pasi",
+      "initials": "PP",
+      "name": "Prince Pasi",
+      "role": "Founder & CEO",
+      "phone": "+91 90049 29362",
+      "phoneHref": "tel:+919004929362",
+      "email": "princepasi060@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/prince-pasi/",
+      "shortBio": "Technology, business development and cybersecurity. Drives product strategy, ERP & CRM solutions, and strategic growth.",
+      "bio": "With a strong foundation in technology, business development and cybersecurity, Prince drives ASKSHREE's vision towards building practical, technology-led solutions for modern businesses. His focus lies in product strategy, ERP & CRM solutions, technology and strategic business growth.",
+      "quote": "Build the solution around the business, not the business around the solution."
+    },
+    {
+      "id": "shubham-shinde",
+      "initials": "SS",
+      "name": "Shubham Shinde",
+      "role": "Co-Founder & COO",
+      "phone": "+91 96370 90150",
+      "phoneHref": "tel:+919637090150",
+      "email": "shubshinde77@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/shubham-shinde007/",
+      "shortBio": "Technology, marketing and business operations. Leads growth, client experience and the systems behind sustainable scale.",
+      "bio": "Bringing together technology, marketing and business operations, Shubham focuses on turning ASKSHREE's vision into effective execution. He leads the company's growth, operations, client experience and internal execution, helping build the systems and the people behind sustainable scale.",
+      "quote": "A business scales when its people, processes and technology move as one."
+    }
+  ],
+
+  "footer": {
+    "blurb": "Growing businesses. Delivering solutions. A Pan-India vision with an India-first approach.",
+    "columns": [
+      {
+        "heading": "Solutions",
+        "links": [
+          { "label": "CRM Solutions", "href": "/solutions/crm" },
+          { "label": "ERP Solutions", "href": "/solutions/erp" },
+          { "label": "Lead Generation", "href": "/solutions#lead-generation" },
+          { "label": "AI & Automation", "href": "/solutions#ai-solutions" }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          { "label": "About us", "href": "/about" },
+          { "label": "Industries", "href": "/industries" },
+          { "label": "Careers", "href": "/careers" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      }
+    ]
+  }
+}

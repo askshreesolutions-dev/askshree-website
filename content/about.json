@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "About",
+    "description": "ASKSHREE SOLUTIONS is a business growth and technology company, built to help businesses grow, strengthen their operations, and move towards their next level of success."
+  },
+
+  "hero": {
+    "eyebrow": "About ASKSHREE SOLUTIONS",
+    "title": "We don't just provide solutions.",
+    "titleAccent": "We understand the business behind the problem.",
+    "body": [
+      "ASKSHREE SOLUTIONS is a business growth and technology company, built to help businesses grow, strengthen their operations, and move towards their next level of success.",
+      "We work across the areas that drive growth: sales and business development, digital marketing, lead generation, client management, telecalling, follow-ups, deal closure, social media and SEO. Alongside that we enable businesses with customised CRM and ERP solutions and strategic technical consultation."
+    ]
+  },
+
+  "sheet": {
+    "title": "Company sheet",
+    "rows": [
+      {
+        "n": "01",
+        "title": "Business + technology",
+        "note": "Growth work and the systems under it, in one ecosystem."
+      },
+      {
+        "n": "02",
+        "title": "Pan-India vision",
+        "note": "Working with businesses across industries and stages of growth."
+      },
+      {
+        "n": "03",
+        "title": "India-first approach",
+        "note": "Built for how Indian businesses actually operate."
+      },
+      {
+        "n": "04",
+        "title": "Emerging focus",
+        "note": "AI · Cybersecurity"
+      }
+    ]
+  },
+
+  "philosophy": {
+    "kicker": "Our philosophy",
+    "title": "Every business is different. Its solutions should be too.",
+    "body": [
+      "We believe businesses should not have to reshape themselves around rigid, standardised software. Solutions should be built around the way a business actually works, the challenges it carries, and where it wants to go.",
+      "From creating opportunities and strengthening customer relationships to streamlining processes and enabling technology-driven growth, we bring business and technology together under one ecosystem, helping companies build stronger foundations today and scale with confidence tomorrow."
+    ]
+  },
+
+  "halves": {
+    "kicker": "What we work across",
+    "title": "Two halves of the same job",
+    "columns": [
+      {
+        "icon": "trending-up",
+        "title": "Growth & revenue",
+        "tags": [
+          "Sales & business development",
+          "Lead generation",
+          "Digital marketing",
+          "Telecalling",
+          "Follow-ups",
+          "Deal closure",
+          "Client management",
+          "Social media",
+          "SEO"
+        ]
+      },
+      {
+        "icon": "cpu",
+        "title": "Technology & systems",
+        "tags": [
+          "Customised CRM",
+          "Customised ERP",
+          "Workflow automation",
+          "AI solutions",
+          "Dashboards & reporting",
+          "Technical consultation",
+          "AI",
+          "Cybersecurity"
+        ]
+      }
+    ]
+  },
+
+  "founders": {
+    "kicker": "Founders' desk",
+    "title": "The people behind it"
+  },
+
+  "thought": {
+    "kicker": "Our thought",
+    "title": "Different strengths. One vision.",
+    "body": "We believe businesses grow faster when technology, strategy and execution work together, and that's the foundation ASKSHREE SOLUTIONS is being built on.",
+    "cta": { "label": "Start a conversation", "href": "/contact" }
+  }
+}

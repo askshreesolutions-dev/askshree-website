@@ -1,0 +1,94 @@
+{
+  "page": {
+    "kicker": "Industries we serve",
+    "title": "Adapting to the demands\nof every industry",
+    "intro": "We build for businesses across sectors, and for the way each one measures a good day.",
+    "metaTitle": "Industries",
+    "metaDescription": "AskShree Solutions builds CRM, ERP and growth systems for SaaS, IoT, finance, medical, education, construction, supply chain, hospitality and more."
+  },
+
+  "items": [
+    {
+      "n": "01",
+      "name": "SaaS & Software",
+      "icon": "cloud",
+      "note": "Trial-to-paid funnels, usage-driven expansion and renewal visibility."
+    },
+    {
+      "n": "02",
+      "name": "IoT & Technology",
+      "icon": "cpu",
+      "note": "Long, technical sales cycles with device fleets and service contracts behind them."
+    },
+    {
+      "n": "03",
+      "name": "IT & Tech Startups",
+      "icon": "rocket",
+      "note": "Process where there was none, without slowing the team down."
+    },
+    {
+      "n": "04",
+      "name": "Non-Tech Businesses & Startups",
+      "icon": "store",
+      "note": "Systems that a team without an IT department can actually run."
+    },
+    {
+      "n": "05",
+      "name": "Finance & Financial Services",
+      "icon": "landmark",
+      "note": "Compliance trails, role-based access and defensible reporting."
+    },
+    {
+      "n": "06",
+      "name": "Medical & Pharma",
+      "icon": "stethoscope",
+      "note": "Distribution, field teams and records that must stay accurate."
+    },
+    {
+      "n": "07",
+      "name": "Education & Academia",
+      "icon": "graduation-cap",
+      "note": "Admissions, administration and stakeholder communication in one framework."
+    },
+    {
+      "n": "08",
+      "name": "Construction & Real Estate",
+      "icon": "hard-hat",
+      "note": "Site-to-office visibility, project costing and approval workflows."
+    },
+    {
+      "n": "09",
+      "name": "Supply Chain & FMCG",
+      "icon": "truck",
+      "note": "Inventory accuracy, distributor networks and order-to-cash."
+    },
+    {
+      "n": "10",
+      "name": "Lodging, Hotels & Restaurants",
+      "icon": "utensils",
+      "note": "Bookings, procurement and multi-outlet reporting."
+    }
+  ],
+
+  "emerging": {
+    "heading": "Emerging focus",
+    "note": "Two areas we are deliberately building depth in.",
+    "items": [
+      {
+        "name": "AI",
+        "icon": "sparkles",
+        "note": "Applied to operations and decisions, not bolted on as a feature."
+      },
+      {
+        "name": "Cybersecurity",
+        "icon": "shield",
+        "note": "Built into how systems are designed rather than audited in afterwards."
+      }
+    ]
+  },
+
+  "closing": {
+    "title": "And many more.",
+    "body": "If your sector isn't listed, it usually means we haven't written it down yet, not that we haven't worked the problem. Tell us how your business runs and we'll tell you honestly whether we're the right fit."
+  }
+}

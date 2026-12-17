@@ -1,0 +1,149 @@
+{
+  "page": {
+    "kicker": "Our solutions",
+    "title": "Seven levers.\nOne ecosystem.",
+    "intro": "Growth work and the technology under it, delivered by the same team, so nothing is handed off and lost.",
+    "metaTitle": "Solutions",
+    "metaDescription": "Lead generation, sales development, digital marketing, CRM, ERP, AI and workflow automation: the seven levers AskShree Solutions works, and the systems underneath them."
+  },
+
+  "items": [
+    {
+      "id": "lead-generation",
+      "n": "01",
+      "icon": "target",
+      "title": "Lead Generation",
+      "short": "Attract qualified demand",
+      "body": "Identify and connect with high-potential prospects, so the pipeline stays full of qualified opportunity instead of noise.",
+      "long": "We identify and connect with high-potential prospects, helping your business build a consistent pipeline of qualified opportunities and accelerate revenue growth. Targeted outreach rather than volume for its own sake.",
+      "points": [
+        "Prospect research and list building against your actual ICP",
+        "Multi-channel outreach: email, calls, social",
+        "Qualification criteria agreed before the first conversation",
+        "Handover into the CRM with full context attached"
+      ]
+    },
+    {
+      "id": "sales-development",
+      "n": "02",
+      "icon": "route",
+      "title": "Sales Development",
+      "short": "Nurture and convert",
+      "body": "Qualification, follow-ups, appointment setting and pipeline hygiene: the unglamorous work that lifts conversion.",
+      "long": "We streamline your sales process through lead qualification, follow-ups, appointment setting and pipeline management, improving conversion rates and making the numbers something you can plan against.",
+      "points": [
+        "Lead qualification and routing to the right owner",
+        "Follow-up cadences that actually get run",
+        "Appointment setting and meeting preparation",
+        "Pipeline hygiene so the forecast means something"
+      ]
+    },
+    {
+      "id": "digital-marketing",
+      "n": "03",
+      "icon": "megaphone",
+      "title": "Digital Marketing",
+      "short": "Build visibility and demand",
+      "body": "Visibility and demand through campaigns, content, SEO, social and paid, pointed at the audience that actually buys.",
+      "long": "We increase brand visibility, attract the right audience and generate demand through strategic digital campaigns, content marketing, SEO, social media and paid advertising, measured against pipeline rather than impressions.",
+      "points": [
+        "Campaign strategy tied to a revenue target",
+        "Content and SEO for the searches your buyers make",
+        "Social media management and community building",
+        "Paid advertising with spend accountable to outcomes"
+      ]
+    },
+    {
+      "id": "crm-solutions",
+      "n": "04",
+      "icon": "users",
+      "title": "CRM Solutions",
+      "short": "Manage every relationship",
+      "body": "Every customer interaction in one place: leads captured, opportunities tracked, follow-ups automated, nothing dropped.",
+      "long": "We centralise customer interactions, manage leads efficiently, track opportunities and strengthen customer relationships through a structured, scalable sales process built to your stages and your fields.",
+      "href": "/solutions/crm",
+      "linkLabel": "Open the CRM page",
+      "points": [
+        "Lead capture from every source, deduplicated",
+        "Pipeline stages configured to how you actually sell",
+        "Automated follow-ups, reminders and escalations",
+        "Live dashboards on pipeline, conversion and activity"
+      ]
+    },
+    {
+      "id": "erp-solutions",
+      "n": "05",
+      "icon": "boxes",
+      "title": "ERP Solutions",
+      "short": "Streamline operations",
+      "body": "Core operations on a single platform, with real-time visibility, process automation and decisions backed by data.",
+      "long": "We integrate and manage critical business operations from a single platform, providing real-time visibility, improved efficiency, process automation and data-driven decision-making across departments.",
+      "href": "/solutions/erp",
+      "linkLabel": "Open the ERP page",
+      "points": [
+        "Inventory, projects, finance and workforce in one system",
+        "Approval and document workflows that route themselves",
+        "Real-time reporting instead of month-end reconciliation",
+        "Custom dashboards per role, not one report for everyone"
+      ]
+    },
+    {
+      "id": "ai-solutions",
+      "n": "06",
+      "icon": "sparkles",
+      "title": "AI Solutions",
+      "short": "Scale without headcount",
+      "body": "Automate the repetitive, surface the insight, sharpen the decision. Applied where it earns its place, not as a badge.",
+      "long": "We use Artificial Intelligence to automate repetitive tasks, improve productivity, generate insight, enhance customer engagement and support smarter business decisions, applied where it earns its place.",
+      "points": [
+        "Document and data extraction from the formats you already receive",
+        "Assistants that answer from your own operational data",
+        "Lead scoring and next-best-action recommendations",
+        "Forecasting and anomaly detection on live numbers"
+      ]
+    },
+    {
+      "id": "workflow-automation",
+      "n": "07",
+      "icon": "workflow",
+      "title": "Workflow Automation",
+      "short": "Remove the manual steps",
+      "body": "Approvals, notifications, reporting and data movement between systems, running without anyone chasing them.",
+      "long": "We eliminate manual processes by automating business workflows, approvals, notifications, reporting and data movement across systems, saving time and reducing operational cost.",
+      "points": [
+        "Approval chains with escalation and audit trail",
+        "Notifications on the channels your team already uses",
+        "Scheduled reporting delivered rather than requested",
+        "Integrations that keep two systems honest with each other"
+      ]
+    }
+  ],
+
+  "ecosystem": {
+    "kicker": "The ecosystem",
+    "title": "From first touch to a business that runs itself",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Lead Generation",
+        "note": "Attract qualified demand"
+      },
+      {
+        "n": "02",
+        "title": "Sales Development",
+        "note": "Nurture and convert"
+      },
+      {
+        "n": "03",
+        "title": "CRM Solutions",
+        "note": "Manage every relationship"
+      },
+      { "n": "04", "title": "ERP Solutions", "note": "Streamline operations" },
+      {
+        "n": "05",
+        "title": "AI & Automation",
+        "note": "Scale without headcount"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "title": "Careers",
+    "description": "We are a small team that does growth work and builds the systems under it. If you want your work to land on a real business rather than a roadmap, these are the open roles at AskShree Solutions."
+  },
+
+  "hero": {
+    "eyebrow": "Careers",
+    "title": "Small team.",
+    "titleAccent": "Real ownership.",
+    "body": "We are not big enough to hide in. Everyone here talks to clients, sees their work reach a real business, and owns an outcome rather than a ticket queue. If that sounds like a lot, it is. It is also the fastest way to get good at this.",
+    "primaryCta": { "label": "See open roles", "href": "#open-roles" },
+    "secondaryCta": { "label": "How we hire", "href": "#how-we-hire" },
+    "stats": [
+      { "value": "7", "label": "Solutions under one roof" },
+      { "value": "2", "label": "Founders who read every application" },
+      { "value": "1", "label": "Week, typical time to a decision" }
+    ]
+  },
+
+  "why": {
+    "kicker": "What it is like here",
+    "title": "The honest version",
+    "intro": "Every careers page says ownership and growth. Here is what those words actually mean on this team, including the parts that will not suit everyone.",
+    "items": [
+      {
+        "icon": "target",
+        "title": "You own an outcome",
+        "body": "Not a task list. You are handed a client problem and the room to solve it, and you are the one who reports on whether it worked."
+      },
+      {
+        "icon": "users",
+        "title": "You meet the client",
+        "body": "Everyone is client-facing, including the people who build. Requirements do not reach you through three layers of translation."
+      },
+      {
+        "icon": "route",
+        "title": "You will cross lanes",
+        "body": "A small team means the marketer learns the CRM and the engineer sits in on discovery. If you want one narrow specialism, this is the wrong place."
+      },
+      {
+        "icon": "graduation-cap",
+        "title": "You are taught, not thrown",
+        "body": "A founder works alongside you for the first month. We would rather spend that time than watch someone quietly struggle."
+      },
+      {
+        "icon": "layout-dashboard",
+        "title": "Your work ships",
+        "body": "We build for businesses that go live in weeks, not quarters. What you make this month is in somebody's hands next month."
+      },
+      {
+        "icon": "flag",
+        "title": "You can say the hard thing",
+        "body": "Disagreeing with a founder is not a career risk here. Being quiet about a problem until it lands on a client is."
+      }
+    ]
+  },
+
+  "roles": {
+    "kicker": "Open roles",
+    "title": "Where we need people",
+    "intro": "Pan-India, with the team based in Pune. Remote works if you can overlap with the rest of us and travel to a client when it matters.",
+    "empty": "No open roles right now. Send us a note anyway, we keep good applications on file.",
+    "items": [
+      {
+        "id": "sales-development-executive",
+        "n": "01",
+        "icon": "route",
+        "title": "Sales Development Executive",
+        "team": "Growth",
+        "type": "Full-time",
+        "location": "Pune / Remote",
+        "experience": "0–2 years",
+        "summary": "Work the top of the pipeline: research accounts, start conversations, qualify properly, and hand over opportunities with the context attached.",
+        "whatYouDo": [
+          "Research target accounts against a real ICP rather than a scraped list",
+          "Run multi-channel outreach over email, calls and LinkedIn",
+          "Qualify against criteria agreed with the client before the first call",
+          "Keep the CRM honest, because the forecast is built on what you enter"
+        ],
+        "whatWeLookFor": [
+          "You can write a short email that someone actually replies to",
+          "You are comfortable being told no several times a day",
+          "You are organised without being reminded to be",
+          "Fluent English and Hindi; a third language is a real advantage"
+        ]
+      },
+      {
+        "id": "crm-implementation-consultant",
+        "n": "02",
+        "icon": "users",
+        "title": "CRM Implementation Consultant",
+        "team": "Delivery",
+        "type": "Full-time",
+        "location": "Pune",
+        "experience": "2–5 years",
+        "summary": "Sit with a client, work out how they actually sell, and shape a CRM around that instead of making them bend to a default pipeline.",
+        "whatYouDo": [
+          "Run discovery with sales teams and map their real stages, not the ideal ones",
+          "Configure pipelines, fields, automations and dashboards to match",
+          "Migrate existing data without losing history or creating duplicates",
+          "Train the team who will use it, and stay on through the first month live"
+        ],
+        "whatWeLookFor": [
+          "Hands-on with at least one CRM platform, end to end",
+          "You ask why a process exists before you automate it",
+          "You can explain a technical trade-off to a sales head in plain language",
+          "Patience: adoption is a people problem more than a software one"
+        ]
+      },
+      {
+        "id": "erp-functional-analyst",
+        "n": "03",
+        "icon": "boxes",
+        "title": "ERP Functional Analyst",
+        "team": "Delivery",
+        "type": "Full-time",
+        "location": "Pune",
+        "experience": "2–6 years",
+        "summary": "Translate how a business really runs into a system that runs it: inventory, finance, projects and the approvals that hold them together.",
+        "whatYouDo": [
+          "Document current operations across departments, including the spreadsheets nobody mentions",
+          "Design workflows, approval chains and role-based reporting",
+          "Work with the build team on configuration and integrations",
+          "Run UAT with the people who will live in the system daily"
+        ],
+        "whatWeLookFor": [
+          "Experience on an ERP implementation in manufacturing, retail or services",
+          "You are comfortable in a warehouse or on a shop floor, not only in a meeting room",
+          "Strong on process mapping and documentation",
+          "You push back when a request would make the system worse"
+        ]
+      },
+      {
+        "id": "performance-marketing-executive",
+        "n": "04",
+        "icon": "megaphone",
+        "title": "Performance Marketing Executive",
+        "team": "Growth",
+        "type": "Full-time",
+        "location": "Pune / Remote",
+        "experience": "1–3 years",
+        "summary": "Run campaigns that are measured against pipeline, not impressions. Content, SEO, social and paid, pointed at the audience that actually buys.",
+        "whatYouDo": [
+          "Plan and run paid campaigns with spend accountable to qualified leads",
+          "Build content and SEO around the searches our clients' buyers make",
+          "Manage social channels and the reporting that goes with them",
+          "Close the loop with sales on what converted and what did not"
+        ],
+        "whatWeLookFor": [
+          "You have run a budget yourself and can defend how you spent it",
+          "Comfortable in analytics; you can tell a real signal from a nice-looking chart",
+          "You write well enough that copy does not always need a second pair of hands",
+          "Curious about the client's business, not just the channel"
+        ]
+      },
+      {
+        "id": "automation-engineer",
+        "n": "05",
+        "icon": "workflow",
+        "title": "Automation Engineer",
+        "team": "Engineering",
+        "type": "Full-time",
+        "location": "Pune / Remote",
+        "experience": "2–5 years",
+        "summary": "Remove the manual steps: approvals, notifications, reporting and the data movement that keeps two systems honest with each other.",
+        "whatYouDo": [
+          "Build integrations between CRM, ERP and the tools a client already pays for",
+          "Automate approval chains, escalations and scheduled reporting",
+          "Apply AI where it earns its place: extraction, scoring, assistants on client data",
+          "Own reliability, including what happens when an integration fails at 2am"
+        ],
+        "whatWeLookFor": [
+          "Strong scripting and comfort with REST APIs, webhooks and queues",
+          "You have debugged someone else's integration and lived to describe it",
+          "You design for failure rather than for the happy path",
+          "Pragmatic about tools; the client's stack is the constraint, not your preference"
+        ]
+      },
+      {
+        "id": "business-analyst-intern",
+        "n": "06",
+        "icon": "graduation-cap",
+        "title": "Business Analyst Intern",
+        "team": "Delivery",
+        "type": "Internship, 6 months",
+        "location": "Pune",
+        "experience": "Final year or recent graduate",
+        "summary": "Learn how this work is actually done: sit in on discovery, write the documentation, and take real tasks on a live client project.",
+        "whatYouDo": [
+          "Join client discovery sessions and write up what was agreed",
+          "Help map processes and prepare test cases before go-live",
+          "Take ownership of a small piece of a live project, with a founder alongside",
+          "Ask the question everyone else in the room assumed was obvious"
+        ],
+        "whatWeLookFor": [
+          "You write clearly; most of this job is making other people understood",
+          "Genuinely interested in how businesses work, not only in the software",
+          "Available full-time for six months, in Pune",
+          "A conversion to a full-time offer is the intended outcome, not a bonus"
+        ]
+      }
+    ]
+  },
+
+  "hiring": {
+    "kicker": "How we hire",
+    "title": "Four steps, about a week",
+    "intro": "No unpaid take-home that takes a weekend, and no panel of six. You will know where you stand at every stage.",
+    "steps": [
+      {
+        "n": "01",
+        "title": "You apply",
+        "note": "A founder reads it. Not a filter, not a keyword match."
+      },
+      {
+        "n": "02",
+        "title": "A first conversation",
+        "note": "Thirty minutes on what you have done and what you want next. You get to ask as much as we do."
+      },
+      {
+        "n": "03",
+        "title": "A working session",
+        "note": "A real problem from our actual work, discussed together in an hour. Nothing to take home."
+      },
+      {
+        "n": "04",
+        "title": "An offer, or a straight no",
+        "note": "With the reason. Either way you hear from us, which should not be remarkable but is."
+      }
+    ]
+  },
+
+  "benefits": {
+    "kicker": "The practical bits",
+    "title": "What comes with it",
+    "items": [
+      "Salary reviewed twice a year, not once",
+      "Hybrid by default, remote where the role allows",
+      "A learning budget that does not need a business case",
+      "Health cover for you and immediate family",
+      "Direct access to both founders, daily",
+      "Paid time off that we expect you to actually take"
+    ]
+  },
+
+  "form": {
+    "heading": "Apply",
+    "note": "A founder reads every application. Expect a reply either way, usually within a working day.",
+    "dialogNote": "Tell us who you are and what you'd want to work on. There's nothing to upload, a link is enough.",
+    "submitLabel": "Send application",
+    "generalRole": "general",
+    "generalRoleLabel": "General application",
+    "success": {
+      "title": "Thanks. That's with us.",
+      "body": "A founder will read it and come back to you personally, usually within a working day."
+    },
+    "error": {
+      "title": "That didn't send.",
+      "body": "Something went wrong on our side. Email us directly and we'll pick it up from there."
+    }
+  },
+
+  "cta": {
+    "kicker": "Nothing fits?",
+    "title": "Tell us what you'd want to do here.",
+    "body": "We would rather hear from someone good with no matching opening than miss them. If you can describe the job you want and why it would pay for itself, that is an application.",
+    "primaryCta": { "label": "Send a general application", "href": "#apply" },
+    "secondaryCta": { "label": "Read about the team", "href": "/about" }
+  }
+}

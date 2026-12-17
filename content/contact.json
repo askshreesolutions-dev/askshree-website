@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Contact",
+    "description": "Tell us what's slowing the business down. We'll come back with a straight read on what we'd build, what it would take, and whether we're the right people for it."
+  },
+
+  "hero": {
+    "eyebrow": "Start here",
+    "title": "Tell us what's slowing the business down.",
+    "body": "We'll come back with a straight read on what we'd build, what it would take, and whether we're the right people for it. No deck, no discovery-call runaround."
+  },
+
+  "form": {
+    "heading": "Enquiry",
+    "note": "One of the founders replies personally, usually within a working day.",
+    "submitLabel": "Send enquiry",
+    "interests": [
+      { "value": "crm", "label": "CRM solution" },
+      { "value": "erp", "label": "ERP solution" },
+      { "value": "lead-generation", "label": "Lead generation" },
+      { "value": "sales-development", "label": "Sales development" },
+      { "value": "digital-marketing", "label": "Digital marketing" },
+      { "value": "ai-automation", "label": "AI & workflow automation" },
+      { "value": "unsure", "label": "Not sure yet, let's talk" }
+    ],
+    "success": {
+      "title": "Thanks. That's with us.",
+      "body": "One of the founders will reply personally, usually within a working day."
+    },
+    "error": {
+      "title": "That didn't send.",
+      "body": "Something went wrong on our side. Email us directly and we'll pick it up from there."
+    }
+  },
+
+  "aside": {
+    "heading": "Or reach a founder directly",
+    "note": "Both of us read our own inbox."
+  },
+
+  "expectations": {
+    "heading": "What happens next",
+    "steps": [
+      {
+        "n": "01",
+        "title": "We read it properly",
+        "note": "A founder, not a form queue."
+      },
+      {
+        "n": "02",
+        "title": "We reply with a straight read",
+        "note": "What we'd build, roughly what it takes, and whether we're the right fit."
+      },
+      {
+        "n": "03",
+        "title": "We talk if it makes sense",
+        "note": "A working conversation about your process, not a sales pitch."
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "kicker": "In their words",
+  "title": "What working with us looks like",
+  "intro": "Three engagements, three different problems: outreach, operations and administration.",
+
+  "items": [
+    {
+      "id": "reworthy",
+      "client": "Reworthy",
+      "industry": "Sustainability & ESG",
+      "service": "Lead Generation & Business Development",
+      "tags": ["lead-generation", "sales-development"],
+      "quote": "AskShree Solutions helped us strengthen our business outreach by identifying high-potential prospects and implementing structured lead generation campaigns. Their strategic approach enabled us to connect with relevant industrial stakeholders and create meaningful business opportunities within the sustainability sector.",
+      "pullQuote": "Their strategic approach enabled us to connect with relevant industrial stakeholders and create meaningful business opportunities."
+    },
+    {
+      "id": "suraksha-city",
+      "client": "Suraksha City",
+      "industry": "Construction & Infrastructure",
+      "service": "Custom ERP Development",
+      "tags": ["erp-solutions", "workflow-automation"],
+      "quote": "AskShree Solutions designed and developed a customized ERP platform tailored to our operational requirements. The system consolidated multiple Excel-based processes into a centralized platform, enabling better monitoring, reporting, and business visibility. The ERP has helped streamline workflows, improve operational efficiency, and provide management with real-time access to critical business information.",
+      "pullQuote": "The system consolidated multiple Excel-based processes into a centralized platform, enabling better monitoring, reporting, and business visibility."
+    },
+    {
+      "id": "mes-wadia",
+      "client": "M.E.S. Wadia College of Engineering",
+      "industry": "Higher Education & Engineering Education",
+      "service": "Education ERP, Digital Marketing & Student Engagement",
+      "tags": ["erp-solutions", "digital-marketing"],
+      "quote": "AskShree Solutions supported our digital transformation initiatives by designing a structured ERP framework tailored for educational operations while also assisting with digital outreach and engagement activities. Their approach helped streamline administrative processes, improve information accessibility, and enhance communication across stakeholders. Through their technology-driven solutions and marketing support, we were able to strengthen operational efficiency and improve engagement with prospective students and industry partners.",
+      "pullQuote": "Their approach helped streamline administrative processes, improve information accessibility, and enhance communication across stakeholders."
+    }
+  ]
+}

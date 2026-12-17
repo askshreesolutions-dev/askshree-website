@@ -1,9 +1,0 @@
-# robots.txt for AskShree
-User-agent: *
-Allow: /
-
-# Disallow admin area
-Disallow: /#admin
-
-# Sitemap location
-Sitemap: https://askshree.com/sitemap.xml
