@@ -108,3 +108,4 @@ and falls back to a flat SVG elevation where WebGL is unavailable.
 
 `scripts/generate-icons.mjs` regenerates `app/icon.png` and `app/apple-icon.png`
 from `public/brand/mark.png`. Run it if the logo ever changes.
+
